@@ -77,18 +77,18 @@ STORIES = [
     },
     {
         "kicker": "UNITED STATES  \u00b7  ECONOMY",
-        "headline": "America sheds 6,000 jobs in November",
+        "headline": "US sheds 6,000 jobs in November",
         "summary": (
-            "US payrolls fall 6,000 in November, far below the 86,000 "
-            "forecast; unemployment eases to 4.0%."
+            "Payrolls fall 6,000, far short of the 86,000 forecast; "
+            "jobless rate dips to 4.0%."
         ),
     },
     {
         "kicker": "SPORT  \u00b7  CHESS",
-        "headline": "Gukesh escapes as Sindarov misses the win in Game 9",
+        "headline": "Gukesh survives as Game 9 ends in a draw",
         "summary": (
-            "Gukesh's risky 1...g6 nearly backfires, but Sindarov misses "
-            "the win; a 41-move draw in Geneva."
+            "Sindarov misses a win in time trouble; the draw in Geneva "
+            "leaves him ahead 5.5-3.5."
         ),
     },
 ]
